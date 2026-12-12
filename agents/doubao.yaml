@@ -1,0 +1,7 @@
+interface:
+  display_name: "人物视频复刻替换"
+  short_description: "以图定人、以视频定动作镜头，一比一复刻生成替换人物视频"
+  default_prompt: "使用 $video-character-replace 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
